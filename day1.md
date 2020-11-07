@@ -31,4 +31,6 @@ For this I proposed a first draft about *worst case* and *best case*.
 
 **best case**: Leapmotion or another discrete input (Like keyboard) that gives the discrete input for the formal system that generates GLSL powered 3D Visuals. These can be understood as an interactive installation.
 
+[Day 2 >>](./day2)
+
 [<< Back to Home](./)
