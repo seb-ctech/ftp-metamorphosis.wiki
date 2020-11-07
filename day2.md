@@ -1,5 +1,7 @@
 # Day 2
 
+## how do I implement this? with which language?
+
 Today I started deciding my programming language to implement my specific requirements. The languages that I was familiar with:
 
 - Python
