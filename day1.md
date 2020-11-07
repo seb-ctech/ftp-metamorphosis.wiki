@@ -19,6 +19,7 @@ Additionally it raised some technical questions:
 
 - how do I implement this? with which language?
 - **how can a complex system, e.g., an L-System relate to a parsed language like GLSL?**
+- how is GLSL compiled? (Intermediate Representation, Abstract Syntax Tree)
 
 ## Strategy and Schedule
 
