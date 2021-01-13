@@ -32,15 +32,14 @@ The Main loop "metamorph-loop" handles the overall flow each frame. It speaks to
 
 We have the graphics module, which is also the main application framework. It starts a quil (processing applet) and binds a setup and update function ("metamorph-loop") from the higher level to it. It takes the abstract data-structure for the meta-algorithm and either builds and executes quil-instructions or if set by the command line arguments uses the glsl-parser to produce a .frag file and rendering it with a quil-shader.
 
-`;renders the state that was updated
-(defn draw-sketch [state]
+`(defn draw-sketch [state]
     (if (= (:mode state) :glsl)
         (render-shader (:shader state))
         (if (contains? state :theorem)
             (render-generation (:theorem state))
-            (q/background 0))))
-; Programmatic creation of a quil sketch
-(defn start-visualization 
+            (q/background 0))))`
+
+`(defn start-visualization 
     [size setup update-loop]
         (q/sketch 
             :size size 
