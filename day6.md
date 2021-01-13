@@ -39,7 +39,6 @@ We have the graphics module, which is also the main application framework. It st
         (if (contains? state :theorem)
             (render-generation (:theorem state))
             (q/background 0))))
-
 ; Programmatic creation of a quil sketch
 (defn start-visualization 
     [size setup update-loop]
