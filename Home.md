@@ -5,4 +5,18 @@ It will be structured by days, like "day 1".
 
 Here you find [my concept](resources/praesentation-sebastian-wilhelm-CT.pdf)
 
-Go to [DAY 1 >>](day1)
+Go to:
+
+[DAY 1 >>](day1)
+
+[DAY 2 >>](day2)
+
+[DAY 3 >>](day3)
+
+[DAY 4 >>](day4)
+
+[DAY 5 >>](day5)
+
+[DAY 6 >>](day6)
+
+[DAY 7 >>](day7)
