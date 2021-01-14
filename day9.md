@@ -1,9 +1,9 @@
 # Day 9
 
-## Meta-Algorithm Composition
+## Formal System Composition
 
-Today I wanted to implement my vision of the meta-algorithm "nested composition" feature inspired by
-classical composition. 
+Today I wanted to implement my vision of the formal system's "nested composition" feature inspired by
+classical composition that is needed as instruction set for the meta-algorithm. 
 
 ---
 
