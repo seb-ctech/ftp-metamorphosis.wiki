@@ -9,6 +9,6 @@ My First approach translates notes to a basic shape, like a circle, square or tr
 
 ![approach 1](./resources/graphics-approach-1.jpeg)
 
-[<< Day 6](./day6)
+[<< Day 6](./day6) [Day 8 >>](./day8) 
 
 [Back Home](./)
