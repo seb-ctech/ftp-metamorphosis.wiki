@@ -28,9 +28,9 @@ However once they were composed to higher-order generations by nesting and varin
 
 Aftewards I applied through the whole pipeline from motif to final cycle and got the following results:
 
-![picture of result](./resources/day8/day8-test8.png)
+![picture of result](./resources/day8/day8-test8.PNG)
 
-![picture of result](./resources/day8/day8-test15.png)
+![picture of result](./resources/day8/day8-test15.PNG)
 
 ![picture of result](./resources/day8/day8-test18.png)
 
