@@ -22,3 +22,5 @@ Go to:
 [DAY 7 >>](day7)
 
 [DAY 8 >>](day8)
+
+[DAY 9 >>](day9)
