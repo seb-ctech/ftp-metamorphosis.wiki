@@ -1,3 +1,46 @@
 # Day 9
 
 ## Meta-Algorithm Composition
+
+Today I wanted to implement my vision of the meta-algorithm "nested composition" feature inspired by
+classical composition. 
+
+---
+
+## Ruleset
+
+Beginning by an axiom each theorem repeats the previous axiom with some ruleset that makes it fit to the current screen. This part is called glue.
+
+### Example Ruleset
+
+Axiom -> (Rule to fit to screen) * Previous Axiom * (1 to 3 times): (Some additional variation on the whole axiom) * (Mutated Axiom by Some degree)
+
+---
+
+## Example Theorems
+
+*Note: the following Strings are produced by the algorithm that I've implemented*
+
+### 1. Generation
+
+**["B" "C" "A" "A"]**
+
+### 2. Generation
+
+["A" "C" **["B" "C" "A" "A"]** "B" "B" ["B" "C" "A" "A" "A"]]
+
+### 3. Generation
+
+["B" "B" **["A" "C" ["B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]]** "C" "A" ["A" "C" ["B" "C" "A" "A"] "B" "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" "C" ["B" "B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "C" "B" "A" "A" "A" "A"]]]
+
+### 4. Generation
+
+["B" "B" **["B" "B" ["A" "C" ["B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "A" "A"] "B" "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" "C" ["B" "B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "C" "B" "A" "A" "A" "A"]]]** "B" "C" ["B" "B" ["A" "C" ["B" "A" "A" "A"] "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "A" "B" ["B" "C" "C" "A" "A"] "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" ["B" "B" "C" "A" "A" "A"] ["B" "A" "A" "A" "A"]] "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "B" "C" "A" "A" "A"]]]]
+
+### 5. Generation
+
+["A" "A" **["B" "B" ["B" "B" ["A" "C" ["B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "A" "A"] "B" "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" "C" ["B" "B" "C" "A" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "C" "B" "A" "A" "A" "A"]]] "B" "C" ["B" "B" ["A" "C" ["B" "A" "A" "A"] "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A"  "A" "B" ["B" "C" "C" "A" "A"] "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" ["B" "B" "C" "A" "A" "A"] ["B" "A" "A" "A" "A"]] "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "B" "C" "A" "A" "A"]]]]** "A" "C" ["B" "B" ["B" "C" ["A" "C" ["B" "A" "A"] "B" "B" ["B" "C" "A" "A" "A" "A"]] "A" "A" ["A" "C" "C" ["C" "C" "A"] "B" "B" "B" ["B" "C" "C" "A"]] "A" ["A" "C" ["B" "B" "C" "C" "A"] "C" "B" ["B" "B" "B" "A" "A" "A"]] "C" "A" ["A" "A" "C" ["B" "C" "C" "C" "A" "A"] "B" ["B" "C" "B" "A" "A" "A" "A"]]] "C" ["B" "B" ["C" "C" ["B" "A" "A" "A" "A"] "B" "B" ["A" "C" "A" "A"]] "C" ["A" "A" "B" ["B" "B" "C" "C" "A" "A" "A"] "B" "B" ["B" "C" "A" "A"]] "C" "A" ["A" ["B" "B" "B" "C" "A" "A" "A"] ["C" "A" "A" "A"]] "A" ["A" "C" "C" ["B" "C" "C" "C" "A" "A"] "B" "B" "B" ["B" "B" "C" "A" "B" "A"]]]] "A" "C" ["B" "B" ["B" "B" ["A" "C" ["B" "C" "A" "A"] "B" "B" ["C" "C" "C" "A" "A"]] "C" "A" ["A" "C" ["B" "C" "A" "A"] "B" "B" "B" ["B" "C" "A" "A" "A"]] "C" "C" ["A" "C" ["B" "A" "A"] "B" "B" "B" ["B" "B" "C" "A" "A" "A"]] "C" "A" "A" ["A" "C" ["B" "C" "C" "A"] "B" "A" ["B" "C" "B" "B" "A"]]] "C" "C" "C" ["B" "B" ["A" "C" ["B" "B" "A" "A" "A"] "B" ["B" "C" "B" "A"]] "C" "A" ["A" "A" "B" ["C" "C" "A"] "B" "B" ["B" "C" "A" "A" "A"]] "C" "A" ["A" ["B" "C" "A" "A" "A"] ["B" "B" "A" "A" "A" "A" "A"]] "A" ["A" "C" ["B" "C" "C" "A" "A"] "B" "B" ["B" "B" "B" "C" "A" "A" "A" "A"]]]]]
+
+[<< Day 8](./day8)
+
+[Back Home](./)
