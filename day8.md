@@ -16,11 +16,11 @@ However once they were composed to higher-order generations by nesting and varin
 
 *The following Examples show what happens when applying the algorithm over two generations (motif --> phrase --> Sentence)
 
-![picture of result](./resources/day8/day8-test1.png)
+![picture of result](./resources/day8/day8-test1.PNG)
 
-![picture of result](./resources/day8/day8-test3.png)
+![picture of result](./resources/day8/day8-test3.PNG)
 
-![picture of result](./resources/day8/day8-test5.png)
+![picture of result](./resources/day8/day8-test5.PNG)
 
 ---
 
@@ -32,19 +32,19 @@ Aftewards I applied through the whole pipeline from motif to final cycle and got
 
 ![picture of result](./resources/day8/day8-test15.PNG)
 
-![picture of result](./resources/day8/day8-test18.png)
+![picture of result](./resources/day8/day8-test18.PNG)
 
-![picture of result](./resources/day8/day8-test19.png)
+![picture of result](./resources/day8/day8-test19.PNG)
 
-![picture of result](./resources/day8/day8-test20.png)
+![picture of result](./resources/day8/day8-test20.PNG)
 
-![picture of result](./resources/day8/day8-test21.png)
+![picture of result](./resources/day8/day8-test21.PNG)
 
-![picture of result](./resources/day8/day8-test23.png)
+![picture of result](./resources/day8/day8-test23.PNG)
 
-![picture of result](./resources/day8/day8-test24.png)
+![picture of result](./resources/day8/day8-test24.PNG)
 
-![picture of result](./resources/day8/day8-test25.png)
+![picture of result](./resources/day8/day8-test25.PNG)
 
 [<< Day 7](./day7) [Day 9 >>](./day9) 
 
