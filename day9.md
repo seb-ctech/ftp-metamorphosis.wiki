@@ -9,11 +9,13 @@ classical composition that is needed as instruction set for the meta-algorithm.
 
 ## Ruleset
 
-Beginning by an axiom each theorem repeats the previous axiom with some ruleset that makes it fit to the current screen. This part is called glue. Then the previous axiom get's repeated unmodified. Afterwards some letters represent slight modifications that bridge the previous axiom together with other modified versions. After that comes a mutated version of the axiom by some degree. The "bridge" and the mutated axiom may repeat one time up to three times.
+Beginning with a simple axiom each theorem repeats the previous axiom with some ruleset as prefix that makes it fit to the current screen. This part is called "glue". Then the previous axiom get's repeated unmodified. Afterwards some letters represent slight modifications that "bridge" the previous axiom together with other modified versions. After that comes a mutated version of the axiom. The mutation takes only place buy some measure of degree that controls the "intensity" of the change, to avoid disrupting the cohesion. When mutating a letter, it get's either replaced, doubled or removed. The "bridge" and the mutated axiom may repeat from one time up to three times.
 
-### Example Ruleset
+The resulting theorem contains nested structures of the previous iterations. When mutating the mutation goes down each generation until finding the starting axiom and changing it. 
 
-Axiom -> (Rule to fit to screen) * Previous Axiom * (1 to 3 times): ("Bridge": *Some additional variation on the whole axiom*) * (Mutated Axiom by Some degree)
+### Resulting Formula for the formal system
+
+Axiom --> (Rule to fit to screen) + Previous Axiom + (1 to 3 times) { ("Bridge": *Some additional variation on the whole axiom*) + (Mutated Axiom by Some degree, *by going down the nested structure until there is none*) }
 
 ---
 
