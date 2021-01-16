@@ -14,7 +14,7 @@ Which produced some rather boring results that are not worth being mentioned.
 
 However once they were composed to higher-order generations by nesting and varing them, the system started producing interesting results, even though the properties did not change over each generation (the meta-algorithm is not yet implemented and therefore there is no mutation and variation yet).
 
-*The following Examples show what happens when applying the algorithm over two generations (motif --> phrase --> Sentence)
+*The following Examples show what happens when applying the algorithm over two generations (motif --> phrase --> Sentence)*
 
 ![picture of result](./resources/day8/day8-test1.PNG)
 
