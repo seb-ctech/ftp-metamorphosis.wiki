@@ -16,36 +16,33 @@ After reviewing my old TODOs I realized that I had three central "interfaces" th
 These two abstract data-structures and two translation rules have different requirements for the information that they represent.
 
 The "input-data" needs to carry information about:
-    - expressiveness (to make it "fun" and relevant to interact with the system with different approaches)
-    - "timing"/"duration" 
-    - "speed"/"intensity"
-    - be able to represent a sequence of distinct qualities (similar to different notes in music)
-    - pauses or breaks
+
+* expressiveness (to make it "fun" and relevant to interact with the system with different approaches)
+* "timing"/"duration" 
+* "speed"/"intensity"
+* be able to represent a sequence of distinct qualities (similar to different notes in music)
+* pauses or breaks
 
 The "formal-system" needs to: 
-    - be sequential and nested (as we have already seen on [Day 9](./day9) )
-    - contain information about it's "generation scope"
-    - needs to contain information about different command "classes" (as we have already seen on [Day 9](./day9), for bridges, glues and mutated structures).
-    - some way to parametrize or quantize these commands (to remove randomness out of the equation)
+
+* be sequential and nested (as we have already seen on [Day 9](./day9) )
+* contain information about it's "generation scope"
+* needs to contain information about different command "classes" (as we have already seen on [Day 9](./day9), for bridges, glues and mutated structures).
+* some way to parametrize or quantize these commands (to remove randomness out of the equation)
 
 The "meta-ruleset" translation needs to:
     
-    * mutate recursively from the current generation down to the first
-    
-    * the mutation must consider single entries (as we have seen on [Day 9](./day9) )
-    
-    * the mutation must consider collective mutations (like reversing, shuffling, partial shuffling or other intricate swapping and order-changing algorithms)
+* mutate recursively from the current generation down to the first
+* the mutation must consider single entries (as we have seen on [Day 9](./day9) )
+* the mutation must consider collective mutations (like reversing, shuffling, partial shuffling or other intricate swapping and order-changing algorithms)
 
 The "graphical-ruleset" translation needs to:
     
-    * be composable into layers
-    
-    * produce visually balanced graphics that fit to the screen
-    
-    * translate the "command classes" to geometry commands, visual property commands and transformation 
-    commands respectively.
-    
-    * produce visual recognizable and appealing motifs
+* be composable into layers
+* produce visually balanced graphics that fit to the screen   
+* translate the "command classes" to geometry commands, visual property commands and transformation 
+commands respectively.
+* produce visual recognizable and appealing motifs
 
 ## Next Steps
 
