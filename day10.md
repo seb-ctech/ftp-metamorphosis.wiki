@@ -29,15 +29,23 @@ The "formal-system" needs to:
     - some way to parametrize or quantize these commands (to remove randomness out of the equation)
 
 The "meta-ruleset" translation needs to:
-    - mutate recursively from the current generation down to the first
-    - the mutation must consider single entries (as we have seen on [Day 9](./day9) )
-    - the mutation must consider collective mutations (like reversing, shuffling, partial shuffling or other intricate swapping and order-changing algorithms)
+    
+    * mutate recursively from the current generation down to the first
+    
+    * the mutation must consider single entries (as we have seen on [Day 9](./day9) )
+    
+    * the mutation must consider collective mutations (like reversing, shuffling, partial shuffling or other intricate swapping and order-changing algorithms)
 
 The "graphical-ruleset" translation needs to:
-    - be composable into layers
-    - produce visually balanced graphics that fit to the screen
-    - translate the "command classes" to geometry commands, visual property commands and transformation commands respectively.
-    - produce visual recognizable and appealing motifs
+    
+    * be composable into layers
+    
+    * produce visually balanced graphics that fit to the screen
+    
+    * translate the "command classes" to geometry commands, visual property commands and transformation 
+    commands respectively.
+    
+    * produce visual recognizable and appealing motifs
 
 ## Next Steps
 
