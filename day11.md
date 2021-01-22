@@ -1,6 +1,9 @@
 # Day 11
 
+Today I designed the two abstract data-structure that hold the syntax for the previously defined steps. 
 ## Input Language
+
+The first step was to conceive the data structure that implements a syntax to abstract the implementation of the specific input device. 
 
 This structure needs to carry three informations, some distinctive form or shape (called signal), a duration and an intensity.
 
