@@ -28,3 +28,7 @@ Go to:
 [DAY 10 >>](day10)
 
 [DAY 11 >>](day11)
+
+[DAY 12 >>](day12)
+
+[DAY 13 >>](day13)
