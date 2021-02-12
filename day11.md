@@ -13,27 +13,19 @@ This would be a visual representation of such a sequence over time:
 
 ![input sequence](./resources/input-sequence.png)
 
+~~~~
     {:signal :A :duration 1/20 :intensity 0.2}
-
     {:signal :B :duration 3/20 :intensity 0.5}
-
     {:signal :A :duration 2/20 :intensity 0.8}
-
     {:signal :B :duration 4/20 :intensity 0.6}
-
     {:signal :B :duration 2/20 :intensity 0.2}
-
     {:signal :C :duration 1/20 :intensity 0.3}
-
     {:signal :break :duration 3/20}
-
     {:signal :C :duration 2/20 :intensity 0.9}
-
     {:signal :A :duration 1/20 :intensity 0.3}
-
     {:signal :B :duration 2/20 :intensity 0.2}
-
     {:signal :C :duration 1/20 :intensity 0.1}
+~~~~
 
 ## Formal System
 

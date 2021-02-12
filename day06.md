@@ -5,17 +5,20 @@
 Today I implemented the High-Level architecture from [Day 3](./day3).
 I devided the program in three modules. 
 
-`(defn -main [& args]
+~~~~
+(defn -main [& args]
   (let [setup (if (nil? args) 
                 gsys/setup-sketch
                 #(assoc (gsys/setup-sketch) :mode (first args)))]
-    (gsys/start-visualization resolution setup metamorph-loop)))`
+    (gsys/start-visualization resolution setup metamorph-loop)))
+~~~~
 
 ### Main Loop
 
 The Main loop "metamorph-loop" handles the overall flow each frame. It speaks to the input module and if no new input is passed it developes the visualization by passing the program state to the l-system module.
 
-`(defn metamorph-loop
+~~~~
+(defn metamorph-loop
   [state]
     (let [event (listen-for-event)
           restart? (:new-input? event)
@@ -26,20 +29,24 @@ The Main loop "metamorph-loop" handles the overall flow each frame. It speaks to
           (do
             (println (:theorem state))
             (assoc state :theorem (evolve-next-generation (:theorem state))))
-          state))))`
+          state))))
+~~~~
 
 ### Graphics Module 
 
 We have the graphics module, which is also the main application framework. It starts a quil (processing applet) and binds a setup and update function ("metamorph-loop") from the higher level to it. It takes the abstract data-structure for the meta-algorithm and either builds and executes quil-instructions or if set by the command line arguments uses the glsl-parser to produce a .frag file and rendering it with a quil-shader.
 
-`(defn draw-sketch [state]
+~~~~
+(defn draw-sketch [state]
     (if (= (:mode state) :glsl)
         (render-shader (:shader state))
         (if (contains? state :theorem)
             (render-generation (:theorem state))
-            (q/background 0))))`
+            (q/background 0))))
+~~~~
 
-`(defn start-visualization 
+~~~~
+(defn start-visualization 
     [size setup update-loop]
         (q/sketch 
             :size size 
@@ -49,7 +56,8 @@ We have the graphics module, which is also the main application framework. It st
             :setup setup
             :update update-loop
             :draw draw-test-motif
-            :middleware [m/fun-mode]))`
+            :middleware [m/fun-mode]))
+~~~~
 
 ### L-System Module
 

@@ -29,7 +29,8 @@ To sum up the challenges:
 
 When implementing, the main challenge was that the input data-structure is nested and branched and therefore also the function list, which does not work as well. So instead I opted for a selective approach that works on a per "scope" basis. Scope here referes to one layer of complexity within the structure, or one sequence. 
 
-`(defn meta-mutate-sequence
+~~~~
+(defn meta-mutate-sequence
     "Function that makes a composed function out of a partial sequence and that takes the same sequence as input" 
     [rate part-sequence]
     (let [linear-list (meta-t/fs-sequence->instructions part-sequence fs->mutation)]
@@ -37,12 +38,14 @@ When implementing, the main challenge was that the input data-structure is neste
                         #(partial (if (seq? %) 
                             (apply partial %) 
                             %) rate) 
-                        linear-list)) part-sequence)))`
+                        linear-list)) part-sequence)))
+~~~~
 
 
 First however we check recursively within a sequence, if there are lower scopes and pass down the related sequence. So the scope itself is responsible for its own mutation. 
 
-`(defn recursive-system-mutation 
+~~~~
+(defn recursive-system-mutation 
     "Function that takes a structure of :gen and :sequence and recursively applies meta-mutate on lower-scope sequences"
     [structure]
     (let [sequence (:sequence structure)
@@ -51,7 +54,8 @@ First however we check recursively within a sequence, if there are lower scopes 
      :sequence (into (vector) (meta-mutate-sequence 0.3 (map #(if (has-lower-level? %)
                                         (recursive-sequence-mutation %)
                                         %)
-        sequence)))}))`
+        sequence)))}))
+~~~~
 
 The function dictionary that the system gets translated to is a collection of anonymous function, which have not been implemented yet. But they all follow the same principle.
 * they take as input a sequence
@@ -59,7 +63,8 @@ The function dictionary that the system gets translated to is a collection of an
 * they can have additional discrete arguments (similar to the graphics dictionary)
 * they also take a mutation rate which affects the amount of change from input to output sequence
 
-`(def fs->mutation {
+~~~~
+(def fs->mutation {
     :unit [
         (list (fn [n rate sequence] (identity sequence)) ['(0.1)])
     ]
@@ -71,12 +76,14 @@ The function dictionary that the system gets translated to is a collection of an
     :property [
         (list (fn [n rate sequence] (identity sequence)) ['(0.1)])
     ]
-})`
+})
+~~~~
 
 And finally tied it together where we combine the original version with the mutated versions to create the next generation.
 This however still uses randomness.
 
-`(defn meta-mutate [structure]
+~~~~
+(defn meta-mutate [structure]
     (let [times (inc (rand-int 3))]
         (loop [remaining times composition []]
             (if (> remaining 0)
@@ -86,6 +93,7 @@ This however still uses randomness.
                         (reduce conj composition (higher-order->)) 
                         (recursive-system-mutation structure)))
                 composition))))`
+~~~~
 
 This functions build an abstract framework. The decisive components are the anonymous dictionary functions. 
 The same is to be said of the graphics translation dictionary, especially the parameters.

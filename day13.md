@@ -12,7 +12,8 @@ For that I had to write several algorithms and adjust the architecture.
 ## 1.
 ### Translate a single non-nested sequence
 
-`(defn fs-sequence->instructions
+~~~~
+(defn fs-sequence->instructions
     "This is a function that transforms a sequence of the formal system to valid provided instruction-set"
     [sequence instruction-set]
     (loop [remaining sequence
@@ -23,10 +24,11 @@ For that I had to write several algorithms and adjust the architecture.
                 (if (= (:class next) :amount)
                     (recur (rest remaining) next instructions)
                     (recur (rest remaining) amount (conj instructions (formal-system->form next instruction-set amount)))))
-            instructions)))`
+            instructions)))
+~~~~
 
-
-`(defn formal-system->form 
+~~~~
+(defn formal-system->form 
     [entry translation-unit amount]
     (let [class (:class entry)
           index (:index entry)
@@ -35,7 +37,8 @@ For that I had to write several algorithms and adjust the architecture.
           params (when (second instruction) (next-possible-entry (second instruction) amount))]
           (if params
             (cons (first instruction) params)
-            (first instruction))))`
+            (first instruction))))
+~~~~
 
 With this function I walk through the formal system and apply an instruction set as a form of "dictionary".
 Here the "amount" class get's also applied as quantitative parameters for the other instruction classes.
@@ -48,7 +51,8 @@ This function is situated with the meta-system, because it serves as an abstract
 
 Next I made an arbitrary testing data-structure as prototype for a possible graphics "dictionary".
 
-`(def fs->quil {
+~~~~
+(def fs->quil {
     :unit [
         '(quil.core/ellipse [
             (0 0 10 10)
@@ -112,7 +116,8 @@ Next I made an arbitrary testing data-structure as prototype for a possible grap
             (2.0)
         ])
     ]
-})`
+})
+~~~~
 
 The Data-structure contains keys for the classes "unit", "transform" and "property". These are lists of instructions that fall into those categories. Each instruction also has a list of possible arguments. This way I can make sure, that every function get's passed the right amount and type of arguments while also having a deterministic set of values, to create a coherent metric.
 
@@ -121,14 +126,16 @@ The Data-structure contains keys for the classes "unit", "transform" and "proper
 ## 3. 
 ### Recursive translation of formal system to Quil-Instruction List
 
-`(defn split-scopes [sequence]
+~~~~
+(defn split-scopes [sequence]
     (loop [prefix []
            remaining sequence]
         (if (> (count remaining) 0) 
            (if (contains? (first remaining) :gen)
                 {:pre prefix :scope (first remaining) :rest (rest remaining)}
                 (recur (conj prefix (first remaining)) (rest remaining)))
-            {:pre prefix})))`
+            {:pre prefix})))
+~~~~
 
 Key to the recursive behavior is a step, which I called "split-scope". 
 The picture below illustrates the general idea.
@@ -139,8 +146,8 @@ Here the dots refere to the instructions of the same level or scope. The Bracket
 The algorithm separates the instructions before the lower scope, the lower scope and the rest. 
 This is needed for the next step.
 
-
-`(defn recursive-translation [sequence]
+~~~~
+(defn recursive-translation [sequence]
     (let [{prefix :pre
            lower-scope :scope
            remaining :rest} (split-scopes sequence)]
@@ -153,7 +160,8 @@ This is needed for the next step.
                     (let [temp (into variation (recursive-translation remaining))]
                         temp)
                     variation))
-            prefix-translated))))`
+            prefix-translated))))
+~~~~
 
 In the next step the function simply applies the "split scope" and translation process to the separated list.
 When it finds a lower scope it wraps it between a "push" and "pop" to reset the transformation matrix.
@@ -167,11 +175,13 @@ Unfortunately I couldn't implement the algorithm with "tail recursion".
 
 The previously mentioned steps produce a linear non-nested list, which thanks to Clojure's "programs are data" can be evaluated as function calls.
 
-`(defn make-quil
+~~~~
+(defn make-quil
     "This is a function that transforms the formal system to valid quil instructions"
     [theorem]
     (let [instructions (recursive-translation (:sequence theorem))]
-        (cons 'do instructions)))`
+        (cons 'do instructions)))
+~~~~
 
 Normally clojure would use macros for this functionality, however macros do not evaluate their arguments before passing it in.
 But since I needed to resolve my "variable" symbol  to it's actual value before passing it as argument, I had to implement it as function!
