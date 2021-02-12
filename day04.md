@@ -48,6 +48,6 @@ The next steps will be:
 - a basic implementation of my proposed algorithm by simplifying the input and output
 - experimenting with l-systems and recursion
 
-[<< Day 3](./day3) [Day 5 >>](./day5)
+[<< Day 3](./day03) [Day 5 >>](./day05)
 
 [Back Home](./)

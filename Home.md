@@ -7,23 +7,23 @@ Here you find [my concept](resources/praesentation-sebastian-wilhelm-CT.pdf)
 
 Go to:
 
-[DAY 1 >>](day1)
+[DAY 1 >>](day01)
 
-[DAY 2 >>](day2)
+[DAY 2 >>](day02)
 
-[DAY 3 >>](day3)
+[DAY 3 >>](day03)
 
-[DAY 4 >>](day4)
+[DAY 4 >>](day04)
 
-[DAY 5 >>](day5)
+[DAY 5 >>](day05)
 
-[DAY 6 >>](day6)
+[DAY 6 >>](day06)
 
-[DAY 7 >>](day7)
+[DAY 7 >>](day07)
 
-[DAY 8 >>](day8)
+[DAY 8 >>](day08)
 
-[DAY 9 >>](day9)
+[DAY 9 >>](day09)
 
 [DAY 10 >>](day10)
 

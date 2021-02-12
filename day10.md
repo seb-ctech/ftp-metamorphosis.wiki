@@ -49,6 +49,6 @@ commands respectively.
 Next I need to consult with Pierre about these thoughts, because the development of these "abstract languages" is crucial. Until then I will try to facilitate the implementation of them, so I can focus my remaining time to developing and refining the translation rules between each step and use the gained experience and insights to write about in my research paper.
 
 
-[<< Day 9](./day9) [Day 11 >>](./day11)
+[<< Day 9](./day09) [Day 11 >>](./day11)
  
 [Back Home](./)

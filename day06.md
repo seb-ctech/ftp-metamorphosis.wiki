@@ -59,6 +59,6 @@ This is the system that implements the meta-algorithmic evolution process. For n
 
 This will implement an event-listening and input processing system that serves as abstract interface between whatever input-system I later implement and the rest of the program. Currently it contains a random input builder and record input functions that uses threading for a timer functionality.
 
-[<< Day 5](./day5) [Day 7 >>](./day7) 
+[<< Day 5](./day05) [Day 7 >>](./day07) 
 
 [Back Home](./)

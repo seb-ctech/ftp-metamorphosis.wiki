@@ -7,6 +7,6 @@ Today I coded a GLSL Parser that takes as input a clojure data structure which i
 !["clojure source code for GLSL Parser](./resources/glsl-parser-clojure.PNG)
 
 
-[<< Day 4](./day4) [Day 6 >>](./day6) 
+[<< Day 4](./day04) [Day 6 >>](./day06) 
 
 [Back Home](./)

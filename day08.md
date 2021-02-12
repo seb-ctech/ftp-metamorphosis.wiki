@@ -46,6 +46,6 @@ Aftewards I applied the algorithm through the whole pipeline from motif to final
 
 ![picture of result](./resources/day8/day8-test25.PNG)
 
-[<< Day 7](./day7) [Day 9 >>](./day9) 
+[<< Day 7](./day07) [Day 9 >>](./day09) 
 
 [Back Home](./)

@@ -24,6 +24,6 @@ The other reason is it's features which make it very suitable for my project's r
 So for now I will try to implement my future experiments in Clojure.
 I may switch to a more familiar language, if the new language becomes an obstacle. 
 
-[<< Day 1](./day1) [Day 3 >>](./day3)
+[<< Day 1](./day01) [Day 3 >>](./day03)
 
 [<< Back to Home](./)

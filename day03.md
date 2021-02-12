@@ -32,6 +32,6 @@ Those two Miro-Boards are subject to change and only at the beginning, however t
 - Come up with a clear ruleset for my own formal system
 - Layout and implement the necessary Interfaces for the Subsystem communication (Input-Processing, Recursive Sequencing and Mutation, GLSL Parsing, Final Output and post-process)
 
-[<< Day 2](./day2) [Day 4 >>](./day4)
+[<< Day 2](./day02) [Day 4 >>](./day04)
 
 [Back Home](./)
