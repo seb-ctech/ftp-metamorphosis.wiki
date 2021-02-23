@@ -99,6 +99,6 @@ This functions build an abstract framework. The decisive components are the anon
 The same is to be said of the graphics translation dictionary, especially the parameters.
 This will be the next focus.
 
-[<< Day 13](./day13)
+[<< Day 13](./day13) [Day 15 >>](./day15)
 
 [Back Home](./)
