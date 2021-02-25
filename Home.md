@@ -36,3 +36,5 @@ Go to:
 [DAY 14 >>](day14)
 
 [DAY 15 >>](day15)
+
+[DAY 16 >>](day16)

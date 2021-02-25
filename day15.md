@@ -89,6 +89,6 @@ The algorithm are still very simple and relatively arbitrary and the translation
 
 In the next steps I will tweak and improve algorithms and instructions to improve the aesthetic quality and user experience
 
-[<< Day 14](./day14)
+[<< Day 14](./day14) [Day 16 >>](./day16)
 
 [Back Home](./)
