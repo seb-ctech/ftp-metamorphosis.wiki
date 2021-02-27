@@ -53,6 +53,6 @@ The lines were caused by arbitrary values for the triangle. So I created four di
 
 This showed some major problems with my algorithms. There is not enough change with the meta-mutation algorithm and the instructions there must be more directed towards certain design goals, or it will be nearly impossible to comprehend the behavior of the project. I will have to also rework the input system. While I chose an arbitrary rule-set for the input before, during my experimentation I noticed, that my actions didn't feel correctly transferred into the system. Yet another problem is the relatively random composition of "transform", "property" and "unit" commands. I noticed that property commands need a higher variety and transforms are very important to build higher-ordered visual units. In general the translation algorithm does not affect the index parameter enough, which results in only a few distinct changes, mainly the same color, a translation here and there, etc... While still being so limited I was impressed about the variety of the results that the system produced. 
 
-[<< Day 15](./day15)
+[<< Day 15](./day15) [Day 17 >>](./day17)
 
 [Back Home](./)
