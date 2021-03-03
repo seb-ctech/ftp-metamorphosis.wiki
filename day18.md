@@ -42,3 +42,7 @@ In the current algorithm "meta-rate" gets called within the scope of "meta-mutat
 ### Conclusion
 
 I now have to adapt all my mutation-instructions to work with the rate parameter. This will hopefully improve the variation of the overall composition. However with the changes in my algorithms I noticed a transfer of control towards the input listener. Which makes the visual quality very dependent of the user input.
+
+[<< Day 17](./day17) [Day 19 >>](./day19)
+
+[Back Home](./)

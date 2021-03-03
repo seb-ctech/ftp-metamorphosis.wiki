@@ -431,6 +431,6 @@ O | Original (GEN-1, o-xxxxxxx)
 
 In general I noticed that the main big problems are a lack of initial variation and a lack of differentiation between branches and subbranches, which is caused by the fact, that every variation is the product of applying the original to itself. I need to introduce some rule to create more variations while still preserving a deterministic behavior. I also have to revisit my input-parsing algorithm to create results that are closer to what the user expects and can comprehend.
 
-[<< Day 16](./day16)
+[<< Day 16](./day16) [Day 18 >>](./day18)
 
 [Back Home](./)
