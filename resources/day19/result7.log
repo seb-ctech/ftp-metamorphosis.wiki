@@ -1,0 +1,198 @@
+
+
+Generation 3 (O-XXX)
+------------------------------------------------------------
+
+O | Original (GEN-2, o-xx)
+	O | Original (GEN-1, o-xxx)
+	O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-1 (GEN-1)
+	TRANS-1 (5) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-2 (GEN-1)
+	TRANS--1 (4) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+
+	-----
+	X | Mutation-1 (GEN-2)
+	TRANS-3 (9) -> TRANS-10 (-6) -> PROP-0 (2) -> O | Original (GEN-1, o-xxx)
+	O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-1 (GEN-1)
+	TRANS-1 (5) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-2 (GEN-1)
+	TRANS--1 (4) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+
+	-----
+	X | Mutation-2 (GEN-2)
+	TRANS-1 (9) -> TRANS-10 (-6) -> PROP-0 (2) -> O | Original (GEN-1, o-xxx)
+	O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-1 (GEN-1)
+	TRANS-1 (5) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-2 (GEN-1)
+	TRANS--1 (4) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+
+	-----
+	X | Mutation-3 (GEN-2)
+	TRANS--1 (8) -> TRANS-10 (-5) -> PROP-0 (2) -> O | Original (GEN-1, o-xxx)
+	O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-1 (GEN-1)
+	TRANS-1 (5) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+	X | Mutation-2 (GEN-1)
+	TRANS--1 (4) -> O | Original (GEN-0)
+		[TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-1 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-2 (GEN-0)
+		TRANS-1 (5) -> TRANS-7 (-6) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+		X | Mutation-3 (GEN-0)
+		TRANS-1 (4) -> TRANS-7 (-5) -> PROP-0 (4) -> [TRANS-0 (4) -> UNIT-1 (4) -> TRANS-1 (2) -> PROP-2 (3) -> UNIT-0 (1) -> UNIT-0 (1) -> UNIT-0 (1)]
+		-----
+
+	-----
+
+	-----
+
