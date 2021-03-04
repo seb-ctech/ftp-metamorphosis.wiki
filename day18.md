@@ -33,11 +33,38 @@ The most important component that until now was still randomized is the sequence
 
 ### Deterministic sequence with circular composition
 
+I first wanted to understand, what works and hard-coded a rotation which lead to a circular composition with random parameters.
+Some results:
 
+![picture 1](./resources/day18/experiment_with_transform_gen2_1.PNG)
+
+![picture 2](./resources/day18/experiment_with_transform_gen3_1.PNG)
+
+![picture 3](./resources/day18/experiment_with_transform3.PNG)
+
+![picture 4](./resources/day18/random_transform_gen3_3.PNG)
+
+![picture 5](./resources/day18/experiment_with_transform11.PNG)
 
 ## Fixed the the deterministic mutation-rate to infuse variation between mutations as well
 
 In the current algorithm "meta-rate" gets called within the scope of "meta-mutate-sequence" so it is only aware of itself. This leads to no distinction between the different copies. The solution therefore would be to move the step that evaluates the rate for each copy on a higher scope that is also aware of information such as, the numbers of repetitions. Now the algorithm distributes the mutation rate based on the copy's index and propagates them down to the lower levels.
+
+## Adapted a new color palette for a more directed aesthetic
+
+The current color palette uses vibrant and complementary colors, which had a nice aesthetic at first, but showed no resemblence to the science-inspired topic. So I went for a cooler more desaturated palette with an accent color. 
+
+![picture 6](./resources/day18/color-palette.PNG)
+
+### Some additional interesting looking results
+
+![picture 7](./resources/day18/color-change.PNG)
+
+![picture 8](./resources/day18/random_transform_gen3_2.PNG)
+
+![picture 9](./resources/day18/color-change3.PNG)
+
+![picture 9](./resources/day18/color-change4.PNG)
 
 ### Conclusion
 
