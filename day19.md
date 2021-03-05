@@ -199,6 +199,6 @@ Keep in mind that the variation through a mutation rate has not been implemented
 
 
 
-[<< Day 18](./day18)
+[<< Day 18](./day18) [Day 20 >>](./day20)
 
 [Back Home](./)

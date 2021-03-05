@@ -40,3 +40,9 @@ Go to:
 [DAY 16 >>](day16)
 
 [DAY 17 >>](day17)
+
+[DAY 18 >>](day18)
+
+[DAY 19 >>](day19)
+
+[DAY 20 >>](day20)
