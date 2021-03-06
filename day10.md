@@ -42,7 +42,7 @@ The "graphical-ruleset" translation needs to:
 * produce visually balanced graphics that fit to the screen   
 * translate the "command classes" to geometry commands, visual property commands and transformation 
 commands respectively.
-* produce visual recognizable and appealing motifs
+* produce visually recognizable and appealing motifs
 
 ## Next Steps
 
