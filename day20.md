@@ -75,9 +75,9 @@ I also tried out, what the end composition would look like, if I only pressed on
 
 ## Conclusions
 
-The Compositions are random but show focused areas, repeating patterns and a good visual rhythm, their complexity is uncomprehensible but readable and pleasing. I still have the problem, that some compositions lose visual balance in Gen 4. This is due to too many repetitions and the scale does not get adapted well enough to the canvas size.
+The Compositions are random but show focused areas, repeating patterns and a good visual rhythm, their complexity is incomprehensible but readable and pleasing. I still have the problem, that some compositions lose visual balance in Gen 4. This is due to too many repetitions and the scale does not get adapted well enough to the canvas size.
 
 
-[<< Day 18](./day19)
+[<< Day 19](./day19) [Day 21 >>](./day21)
 
 [Back Home](./)
