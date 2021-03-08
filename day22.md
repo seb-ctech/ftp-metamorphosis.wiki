@@ -10,9 +10,9 @@ So...
 I Implemented a sequence viewer, to have a visual aid for the timing and overall composition for the input sequence.
 Then I added a generation overview as small ticks at the bottom of the screen.
 
-![Picture 1](resources\day22\input-visualizer.jpg)
+![Picture 1](./resources/day22/input-visualizer.jpg)
 
-![Picture 1](resources\day22\Indicator.jpg)
+![Picture 1](./resources/day22/Indicator.jpg)
 
 
 ## Refactored graphical composition
@@ -45,47 +45,47 @@ The Results behave more like the way that I envisioned at the beginning of my pr
 
 I improved the documentation capabilities and made some functions to keep track of the results, grouping them for every result and a picture for each generation step.
 
-![Picture](resources\day22\capturing-system.PNG)
+![Picture](./resources/day22/capturing-system.PNG)
 
 ### Gen 0 (Motif)
 
-![Picture](resources\day22\0032\gen-0.jpg)
+![Picture](./resources/day22/0032/gen-0.jpg)
 
 ### Gen 1
 
-![Picture](resources\day22\0032\gen-1.jpg)
+![Picture](./resources/day22/0032/gen-1.jpg)
 
 ### Gen 2
 
-![Picture](resources\day22\0032\gen-2.jpg)
+![Picture](./resources/day22/0032/gen-2.jpg)
 
 ### Gen 3
 
-![Picture](resources\day22\0032\gen-3.jpg)
+![Picture](./resources/day22/0032/gen-3.jpg)
 
 ### Gen 4
 
-![Picture](resources\day22\0032\gen-4.jpg)
+![Picture](./resources/day22/0032/gen-4.jpg)
 
 ### Gen 0 (Motif)
 
-![Picture](resources\day22\0042\gen-0.jpg)
+![Picture](./resources/day22/0042/gen-0.jpg)
 
 ### Gen 1
 
-![Picture](resources\day22\0042\gen-1.jpg)
+![Picture](./resources/day22/0042/gen-1.jpg)
 
 ### Gen 2
 
-![Picture](resources\day22\0042\gen-2.jpg)
+![Picture](./resources/day22/0042/gen-2.jpg)
 
 ### Gen 3
 
-![Picture](resources\day22\0042\gen-3.jpg)
+![Picture](./resources/day22/0042/gen-3.jpg)
 
 ### Gen 4
 
-![Picture](resources\day22\0042\gen-4.jpg)
+![Picture](./resources/day22/0042/gen-4.jpg)
 
 ## Made an executable and improved performance
 
@@ -93,7 +93,7 @@ Clojure makes it very easy to export the project as packaged excecutable in form
 So I tried to change the renderer to OPENGL, but it caused some weird wireframe mode, that ruined the visual quality. So just to try I switched from :p2d back to the default :java2d which increased the performance by a lot. The program feels a lot more responsive and not so sluggish. 
 I am not sure what might cause this...
 
-![Picture](resources\day22\exe.PNG)
+![Picture](./resources/day22/exe.PNG)
 
 ## I CAN PROUDLY ANNOUNCE METAMORPHOSIS 2.0.0!!
 
