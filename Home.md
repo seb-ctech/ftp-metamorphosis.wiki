@@ -48,3 +48,5 @@ Go to:
 [DAY 20 >>](day20)
 
 [DAY 21 >>](day21)
+
+[DAY 22 >>](day22)

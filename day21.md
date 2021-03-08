@@ -74,6 +74,6 @@ One noteworthy result is one that combined many features, disjointness for clear
 
 This is where the main development process will stop. I might add some graphical information to improve the feedback and user experience and might add a transition between generation, to make it feel more like it is "morphing". But for the time being I will focus on my thesis.
 
-[<< Day 20](./day20)
+[<< Day 20](./day20) [Day 22 >>](./day22)
 
 [Back Home](./)
