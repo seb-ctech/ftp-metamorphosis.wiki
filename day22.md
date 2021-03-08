@@ -19,6 +19,33 @@ Then I added a generation overview as small ticks at the bottom of the screen.
 
 The glue system simply didn't work. Because of the way they were arranged glues, were not having the effect I wanted, so I basically rewrote the double recursive graphical translation algorithm, which is more readable and more compact now, somehow... Who would have thought?
 
+~~~
+(defn compose-scope 
+    "A function that recursively translates entries and moves level down when it encounters lower-level structures"
+    [sequence]
+    (if (fs/has-sub-seq? sequence)
+        (let [copies (fs/count-copies sequence)
+              scale (if (> copies 0)
+                        (/ 1.0 (* copies 0.4))
+                        1.0)]
+            (loop [{prefix :pre
+                    lower-scope :scope
+                    remaining :rest} (fs/split-scopes sequence)
+                    scoped-instructions [] ]
+                    (let [prefixed-sub-seq (conj (into (conj scoped-instructions '(quil.core/push-matrix))
+                                                (into (meta-t/fs-sequence->instructions prefix fs->quil) 
+                                                        (conj (into ['(quil.core/push-matrix) (list 'quil.core/scale scale)] 
+                                                                (compose-scope (:sequence lower-scope))) 
+                                                            '(quil.core/pop-matrix))))
+                                                '(quil.core/pop-matrix))]
+                        (if remaining
+                            (recur (fs/split-scopes remaining) prefixed-sub-seq)
+                            (conj prefixed-sub-seq)))))
+        (meta-t/fs-sequence->instructions sequence fs->quil)))
+~~~
+
+*(This algorithm is also ironically the doom of my existence. Since it applies a double nested recursion I have an algorithm complexity of (O)^O² Or O to the power of O squared, if I had to guess **Facepalm**)*
+
 The Results behave more like the way that I envisioned at the beginning of my project. However they lose some aspects I loved about the previous versions. 
 
 ![Picture 1](./resources/day22/result8.PNG)
