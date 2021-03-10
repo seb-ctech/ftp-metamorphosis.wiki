@@ -50,3 +50,5 @@ Go to:
 [DAY 21 >>](day21)
 
 [DAY 22 >>](day22)
+
+[FINAL THOUGHTS >>](final)
