@@ -125,6 +125,6 @@ I am not sure what might cause this...
 ## I CAN PROUDLY ANNOUNCE METAMORPHOSIS 2.0.0!!
 
 
-[<< Day 21](./day21)
+[<< Day 21](./day21) [Final Thoughts >>](./final)
 
 [Back Home](./)
