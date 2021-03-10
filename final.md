@@ -53,6 +53,6 @@ Also "Metamorphosis" can not be considered a real unique piece of "art" without 
 
 The biggest question is, if the further development of the system should aim for an artistic experience in form of an installation or as a real framework as a tool to build upon. For that I would need to refactor some components and create additional abstraction layers, so that people can implement their own system on top of it. I also would need to learn about public repositories such as [clojars](https://clojars.org/) and what requirements they have for a valid module. 
 
-[<< Day 22](./day22) [Final Thoughts >>](./final)
+[<< Day 22](./day22)
 
 [Back Home](./)
