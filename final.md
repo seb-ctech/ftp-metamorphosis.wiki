@@ -26,11 +26,11 @@ What slowed me down in the beginning, was the right approach how to test the beh
 
 ### Top down vs Bottom up development
 
-I've always been fascinated by different problem solving approaches such as Buttom Up and Top Down and what results either produce. While I consider my self a "Top-Down" thinker, who breaks down the problem in subsystem and so on. I also grew by implementing some features from the bottom up later on. This showed in [DAY 20](./day20) when I had to complement a whole library for the handling of my own invented data-structure. So reasoning about your concepts by building them from simpler elements is a very strong tool aswell.
+I've always been fascinated by different problem solving approaches such as Bottom Up and Top Down and what results either produce. While I consider my self a "Top-Down" thinker, who breaks down the problem in subsystem and so on. I also grew by implementing some features from the bottom up later on. This showed in [DAY 20](./day20), when I had to complement a whole library for handling my own invented data-structure. So reasoning about your concepts by building them from simpler elements is a very strong tool aswell.
 
 ### Experimenting and Fiddling with parameters
 
-I've never considered my self someone big with experimental processes. I always try to lay out my ideas and plans as crystal clear. However there were simply too many aspects that had to be fixed by iteratively adjusting and observing the behavior, as we could see on [DAY 16](./day16) and once more again on [DAY 21](./day21). This simply shows me that often trial and error is a more suitable solution to complex problems, than just to plan and analyze them. 
+I've never considered my self someone big with experimental processes. I always try to lay out my ideas and plans as crystal clear as possible. However there were simply too many aspects that had to be fixed by iteratively adjusting and observing the behavior, as we could see on [DAY 16](./day16) and once more again on [DAY 21](./day21). This simply shows me that often trial and error is a more suitable solution to complex problems, than just to plan and analyze them. 
 
 ---
 ## Next Steps
@@ -39,11 +39,11 @@ Even though I am happy with my result I wont deny, that there is a lot of improv
 
 ### Implementation of more expressive input devices
 
-One element that would enrichen the whole experience would be a more abstract and intuitive input device than a "keyboard" like the initially stated "leap motion". My abstract event listener and input interface however should make it pretty easy to implement future input devices.
+One element that would enrich the whole experience would be a more abstract and intuitive input device than a "keyboard" like the initially proposed "leap motion". My abstract event listener and input interface however should make it pretty easy to implement future input devices.
 
 ### Improvement of the graphics rendering
 
-One region that without a doubt needs optimization is the rendering system, especially the recursive translation. By improving that I would open the doors to more advanced visual effects, such as animations. However I am also wondering, if this is simply the limitations of processing/quil (which run on the CPU) while switching to Shaders would lift the overhead and transfer it to the GPU. 
+One region that without a doubt needs optimization is the rendering system. Especially the recursive translation. By improving that I would open the doors to more advanced visual effects, such as animations. However I am also wondering, if this is simply the limitations of processing/quil (which run on the CPU) while switching to Shaders would lift the overhead and transfer it to the GPU. 
 
 ### Implementation of more advanced graphical and mutation algorithms
 
@@ -51,7 +51,7 @@ Also "Metamorphosis" can not be considered a real unique piece of "art" without 
 
 ### Publishing as publicly available framework?
 
-The biggest question is if the development of the system should aim for an artistic experience in form of an installation or as a real framework as a tool to build upon. For that I would need to refactor some components and create additional abstraction layers, so that people can implement their own system on top of it. I also would need to learn about public repositories such as "clojars" and what requirements they have for a valid module. 
+The biggest question is, if the further development of the system should aim for an artistic experience in form of an installation or as a real framework as a tool to build upon. For that I would need to refactor some components and create additional abstraction layers, so that people can implement their own system on top of it. I also would need to learn about public repositories such as [clojars](https://clojars.org/) and what requirements they have for a valid module. 
 
 [<< Day 22](./day22) [Final Thoughts >>](./final)
 
