@@ -29,11 +29,11 @@ This would be a visual representation of such a sequence over time:
 
 ## Formal System
 
-A Formal system is composed of a descrete set of entries as alphabet. However I realised, that these entries, be it "Alphabet Letters" or "General Symbols", are arbitrary. More important is how these entries get translated to instructions in the later step. So to facilitate the next step I decided to use a "semantic" approach and give each entry a class of commands that assume a different meaning based on their context ("mutation", "render").
+A Formal system is composed of a discrete set of entries as alphabet. However I realized, that these entries, be it "Alphabet Letters" or "General Symbols", are arbitrary. More important is how these entries get translated to instructions in the later step. So to facilitate the next step I decided to use a "semantic" approach and give each entry a class of commands that assume a different meaning based on their context ("mutation", "render").
 
 A "unit" command is a class of commands that create something, that is perceptible. In the case of graphics, these can be a primitive, like a circle. In case of mutation it creates or removes an entry or a unit or a whole sub-sequence.
 
-A "transform" command is a class of commands that somehow transforms the relationship between two units. In terms of graphics this can be rotation, translation and scalation.
+A "transform" command is a class of commands that somehow transforms the relationship between two units. In terms of graphics this can be rotation, translation and scale.
 In case of mutation it can swap the order and relation of entries to each-other.
 
 A "property" command is a class of commands that gives the next unit some special property. In the case of graphics, this can be "stroke color", "fill color", "stroke weight", etc...

@@ -95,7 +95,7 @@ This however still uses randomness.
                 composition))))`
 ~~~~
 
-This functions build an abstract framework. The decisive components are the anonymous dictionary functions. 
+These functions build an abstract framework. The decisive components are the anonymous dictionary functions. 
 The same is to be said of the graphics translation dictionary, especially the parameters.
 This will be the next focus.
 

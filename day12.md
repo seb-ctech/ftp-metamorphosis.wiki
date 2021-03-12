@@ -19,11 +19,11 @@ The translation also should give the user the feeling of control and to comprehe
 
 1. First we need to find the strongest signal, and check if it has another signal before itself
 
-2. Then we need two separate these two from the rest
+2. Then we need to separate these two from the rest
 
 3. We need to inverse the order of the remaining sequence, to start with a unit
 
-4. then we translate each element by transforming an input entry to a "unit" with an index based on the "signal" preceded by an "amount" with the index determined by the instensity * duration
+4. then we translate each element by transforming an input entry to a "unit" with an index based on the "signal" preceded by an "amount" with the index determined by the intensity * duration
 
 5. Then every third entry gets transformed to a unit or to either a transform or property based on it's intensity.
 

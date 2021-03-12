@@ -2,7 +2,7 @@
 
 ## Implemented basic Input System and Counter
 
-Today I created a prototyping function that allows me to pass a simple input string as arguments to set the initial motif. Then I implemented a counter as a simple form of timer. Now I have a working loop that behaves like the end-result I have in mind, to start prototyping the meta-ruleset and the graphical translation.
+Today I created a prototyping function that allows me to pass a simple input string as arguments to set the initial motif. Then I implemented a counter as a simple form of timer. Now I have a working loop that behaves like the end-result I have in mind, to start prototyping the meta-rule-set and the graphical translation.
 
 ## Requirements for the Translation Steps
 
@@ -30,13 +30,13 @@ The "formal-system" needs to:
 * needs to contain information about different command "classes" (as we have already seen on [Day 9](./day9), for bridges, glues and mutated structures).
 * some way to parametrize or quantize these commands (to remove randomness out of the equation)
 
-The "meta-ruleset" translation needs to:
+The "meta-rule-set" translation needs to:
     
 * mutate recursively from the current generation down to the first
 * the mutation must consider single entries (as we have seen on [Day 9](./day9) )
 * the mutation must consider collective mutations (like reversing, shuffling, partial shuffling or other intricate swapping and order-changing algorithms)
 
-The "graphical-ruleset" translation needs to:
+The "graphical-rule-set" translation needs to:
     
 * be composable into layers
 * produce visually balanced graphics that fit to the screen   

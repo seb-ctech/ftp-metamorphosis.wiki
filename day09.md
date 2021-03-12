@@ -7,9 +7,9 @@ classical composition that is needed as instruction set for the meta-algorithm.
 
 ---
 
-## Ruleset
+## Rule-set
 
-Beginning with a simple axiom each theorem repeats the previous axiom with some ruleset as prefix that makes it fit to the current screen. This part is called "glue". Then the previous axiom get's repeated unmodified. Afterwards some letters represent slight modifications that "bridge" the previous axiom together with other modified versions. After that comes a mutated version of the axiom. The mutation takes only place buy some measure of degree that controls the "intensity" of the change, to avoid disrupting the cohesion. When mutating a letter, it get's either replaced, doubled or removed. The "bridge" and the mutated axiom may repeat from one time up to three times.
+Beginning with a simple axiom each theorem repeats the previous axiom with some rule-set as prefix that makes it fit to the current screen. This part is called "glue". Then the previous axiom gets repeated unmodified. Afterwards some letters represent slight modifications that "bridge" the previous axiom together with other modified versions. After that comes a mutated version of the axiom. The mutation takes only place by some measure of degree that controls the "intensity" of the change, to avoid disrupting the cohesion. When mutating a letter, it gets either replaced, doubled or removed. The "bridge" and the mutated axiom may repeat from one time up to three times.
 
 The resulting theorem contains nested structures of the previous iterations. When mutating the mutation goes down each generation until finding the starting axiom and changing it. 
 

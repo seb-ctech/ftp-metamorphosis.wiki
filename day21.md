@@ -40,7 +40,7 @@ On the other hand I had results that felt empty and disjoint, however they compl
 
 ![picture 16](./resources/day21/result9.PNG)
 
-![picture 17](./resources/day21/result10.PNG)
+![picture 17](./resources/day21/result10_desired.PNG)
 
 ![picture 18](./resources/day21/result20.PNG)
 
